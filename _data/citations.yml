@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-13'
+  last_updated: '2026-12-21'
 papers:
   0K-7XMAAAAAJ:2osOgNQ5qMEC:
     citations: 3
@@ -7,7 +7,7 @@ papers:
     venue_citation: Frontiers in Cell and Developmental Biology 11, 1144936, 2023
     year: '2023'
   0K-7XMAAAAAJ:Tyk-4Ss8FVUC:
-    citations: 2
+    citations: 3
     title: 'SimAQ: Mitigating Experimental Artifacts in Soft X-Ray Tomography using Simulated Acquisitions'
     venue_citation: arXiv preprint arXiv:2508.10821, 2025
     year: '2025'
@@ -31,13 +31,18 @@ papers:
     title: The impact of sex and repeated high-intensity endurance exercise on skeletal muscle glycogen content
     venue_citation: ACTA PHYSIOLOGICA 241, 2025
     year: '2025'
+  0K-7XMAAAAAJ:_FxGoFyzp5QC:
+    citations: 1
+    title: Disproportionate regulation of particle number and glycogenin during glycogen supercompensation
+    venue_citation: The Journal of Physiology, 2026
+    year: '2026'
   0K-7XMAAAAAJ:d1gkVwhDpl0C:
-    citations: 19
+    citations: 20
     title: Demonstrating soft X-ray tomography in the lab for correlative cryogenic biological imaging using X-rays and light microscopy
     venue_citation: Scientific Reports 15 (1), 45491, 2025
     year: '2025'
   0K-7XMAAAAAJ:eQOLeE2rZwMC:
-    citations: 1
+    citations: 2
     title: A semantic segmentation model to predict subcellular glycogen localization using transmission electron microscopy images
     venue_citation: PLoS One 21 (6), e0351502, 2026
     year: '2026'
@@ -52,7 +57,7 @@ papers:
     venue_citation: Autophagy 20 (4), 902-922, 2024
     year: '2024'
   0K-7XMAAAAAJ:u5HHmVD_uO8C:
-    citations: 12
+    citations: 13
     title: Ergosterol mediates aggregation of natamycin in the yeast plasma membrane
     venue_citation: bioRxiv, 2023.12. 05.570146, 2023
     year: '2023'
@@ -76,6 +81,76 @@ papers:
     title: 'Transition analysis 3: Skeletal age estimation program'
     venue_citation: Forensic Science International, 112909, 2026
     year: '2026'
+  DgGgfB8AAAAJ:0ngZmJvimKcC:
+    citations: 4
+    title: 'APE: an anti-poaching multi-agent reinforcement learning benchmark'
+    venue_citation: Seventeenth European workshop on reinforcement learning, 2024
+    year: '2024'
+  DgGgfB8AAAAJ:MDX3w3dAD3YC:
+    citations: 0
+    title: Learning in Competitive-Cooperative Games for Anti-Poaching
+    venue_citation: Workshop on Learning in Games, 2024
+    year: '2024'
+  DgGgfB8AAAAJ:RfUwGJFMQ-0C:
+    citations: 2
+    title: Numerical solution of laminar flow over symmetric NACA airfoils
+    venue_citation: Journal of Fluid Flow, Heat and Mass Transfer (JFFHMT) 8 (1), 147-152, 2021
+    year: '2021'
+  DgGgfB8AAAAJ:SpPTWFSNUtQC:
+    citations: 12
+    title: 'Maximization of extraction of Cadmium and Zinc during recycling of spent battery mix: An application of combined genetic programming and simulated annealing approach'
+    venue_citation: Journal of Cleaner Production 218, 130-140, 2019
+    year: '2019'
+  DgGgfB8AAAAJ:SrKkpNFED5gC:
+    citations: 0
+    title: Approximating nash equilibria in finite-horizon multi-adversarial team Markov games
+    venue_citation: Forty-Second Annual Conference on Uncertainty in Artificial Intelligence, 2026
+    year: '2026'
+  DgGgfB8AAAAJ:V_vSwabWVtYC:
+    citations: 2
+    title: HPA linearization for FBMC-OQAM signals with fast convergence-digital predistortion
+    venue_citation: "2019 16th International Symposium on Wireless Communication Systems (ISWCS \u2026, 2019"
+    year: '2019'
+  DgGgfB8AAAAJ:bXQfdp6S9ecC:
+    citations: 1
+    title: Efficiently Computing Approximate Nash Equilibria in Multi-Adversarial Team Games
+    venue_citation: "Proc. of the 25th International Conference on Autonomous Agents and \u2026, 2026"
+    year: '2026'
+  DgGgfB8AAAAJ:cNe27ouKFcQC:
+    citations: 2
+    title: Cooperative energy efficient resource allocation in fast fading interference networks
+    venue_citation: "2019 International Conference on Wireless and Mobile Computing, Networking \u2026, 2019"
+    year: '2019'
+  DgGgfB8AAAAJ:i_7YvbSbtFEC:
+    citations: 2
+    title: Anti-poaching as a partially observable stochastic game
+    venue_citation: "25\xE8me \xE9dition du congr\xE8s annuel de la Soci\xE9t\xE9 Fran\xE7aise de Recherche \u2026, 2024"
+    year: '2024'
+  DgGgfB8AAAAJ:lK9BDNCuzFgC:
+    citations: 0
+    title: Efficiently computing Nash Equilibria in Multi-Adversarial Team Games
+    venue_citation: ''
+    year: '2025'
+  DgGgfB8AAAAJ:oqD4_j7ulsYC:
+    citations: 1
+    title: Multi-Adversarial Team Games
+    venue_citation: INRAE, 2025
+    year: '2025'
+  DgGgfB8AAAAJ:oursBaop5wYC:
+    citations: 4
+    title: Rank-Envy-Freeness in roommate matchings
+    venue_citation: "ECAI 2023: 26th European Conference on Artificial Intelligence, September 30 \u2026, 2023"
+    year: '2023'
+  DgGgfB8AAAAJ:sbeIDTyQOFgC:
+    citations: 19
+    title: "An integrated framework for minimization of inter lithium\u2010ion cell temperature differences and the total volume of the cell of battery pack for electric vehicles"
+    venue_citation: Energy Storage 1 (2), e41, 2019
+    year: '2019'
+  DgGgfB8AAAAJ:uAPFzskPt0AC:
+    citations: 0
+    title: "Un mod\xE8le de jeu stochastique pour la lutte anti-braconnage et un benchmark pour l'Apprentissage par Renforcement Multi-agents"
+    venue_citation: "JFSMA 2024: 32\xE8mes Journ\xE9es Francophones sur les Syst\xE8mes Multi-Agents, 2024"
+    year: '2024'
   Jxm1UeYAAAAJ:-f6ydRqryjwC:
     citations: 11
     title: A Deterministic Approximation to Neural SDEs
@@ -97,12 +172,12 @@ papers:
     venue_citation: Advances in Neural Information Processing Systems, 2023
     year: '2023'
   Jxm1UeYAAAAJ:2osOgNQ5qMEC:
-    citations: 204
+    citations: 203
     title: Automatic segmentation of colon glands using object-graphs
     venue_citation: Medical image analysis 14 (1), 1-12, 2010
     year: '2010'
   Jxm1UeYAAAAJ:35N4QoGY0k4C:
-    citations: 3
+    citations: 4
     title: Estimation of Counterfactual Interventions under Uncertainties
     venue_citation: Asian Conference on Machine Learning, 2023
     year: '2023'
@@ -112,7 +187,7 @@ papers:
     venue_citation: 2017 8th International Conference on the Network of the Future (NOF), 73-78, 2017
     year: '2017'
   Jxm1UeYAAAAJ:3s1wT3WcHBgC:
-    citations: 5
+    citations: 6
     title: Deterministic uncertainty propagation for improved model-based offline reinforcement learning
     venue_citation: Advances in Neural Information Processing Systems 37, 70313-70348, 2024
     year: '2024'
@@ -127,7 +202,7 @@ papers:
     venue_citation: US Patent App. 17/231,757, 2021
     year: '2021'
   Jxm1UeYAAAAJ:4OULZ7Gr8RgC:
-    citations: 42
+    citations: 46
     title: 'In the picture: Medical imaging datasets, artifacts, and their living review'
     venue_citation: "Proceedings of the 2025 ACM conference on fairness, accountability, and \u2026, 2025"
     year: '2025'
@@ -157,12 +232,12 @@ papers:
     venue_citation: "International Joint Conference on Artificial Intelligence (IJCAI), arXiv \u2026, 2019"
     year: '2019'
   Jxm1UeYAAAAJ:9yKSN-GCB0IC:
-    citations: 21
+    citations: 22
     title: Contextual information access with augmented reality
     venue_citation: "2010 IEEE International Workshop on Machine Learning for Signal Processing \u2026, 2010"
     year: '2010'
   Jxm1UeYAAAAJ:BqipwSGYUEgC:
-    citations: 13
+    citations: 15
     title: 'PAC-Bayes bounds for bandit problems: A survey and experimental comparison'
     venue_citation: "IEEE Transactions on Pattern Analysis and Machine Intelligence 45 (12 \u2026, 2023"
     year: '2023'
@@ -177,17 +252,17 @@ papers:
     venue_citation: Advances in Approximate Bayesian Inference (AABI), 2024
     year: '2024'
   Jxm1UeYAAAAJ:HDshCWvjkbEC:
-    citations: 9
+    citations: 14
     title: Control and Monitoring of Physical System Based on Trained Bayesian Neural Network
     venue_citation: US Patent App. 16/831,174, 2020
     year: '2020'
   Jxm1UeYAAAAJ:HoB7MX3m0LUC:
     citations: 3
     title: Safe control/monitoring of a computer-controlled system
-    venue_citation: US Patent App. 18/259,906, 2024
-    year: '2024'
+    venue_citation: US Patent 12,731,374, 2026
+    year: '2026'
   Jxm1UeYAAAAJ:IWHjjKOFINEC:
-    citations: 27
+    citations: 28
     title: Learning Partially Known Stochastic Dynamics with Empirical PAC Bayes
     venue_citation: International Conference on Artificial Intelligence and Statistics (AISTATS), 2021
     year: '2021'
@@ -267,7 +342,7 @@ papers:
     venue_citation: arXiv preprint arXiv:2610.19046, 2026
     year: '2026'
   Jxm1UeYAAAAJ:Se3iqnhoufwC:
-    citations: 165
+    citations: 166
     title: 'Computer-aided diagnosis from weak supervision: A benchmarking study'
     venue_citation: Computerized medical imaging and graphics 42, 44-50, 2015
     year: '2015'
@@ -292,7 +367,7 @@ papers:
     venue_citation: "Proceedings of the IEEE Conference on Computer Vision and Pattern \u2026, 2017"
     year: '2017'
   Jxm1UeYAAAAJ:ULOm3_A8WrAC:
-    citations: 59
+    citations: 60
     title: Multi-task and multi-view learning of user state
     venue_citation: Neurocomputing 139, 97-106, 2014
     year: '2014'
@@ -327,7 +402,7 @@ papers:
     venue_citation: International Conference on Neural Information Processing, 500-509, 2011
     year: '2011'
   Jxm1UeYAAAAJ:YFjsv_pBGBYC:
-    citations: 21
+    citations: 22
     title: Learning interacting dynamical systems with latent gaussian process odes
     venue_citation: Advances in Neural Information Processing Systems 35, 9188-9200, 2022
     year: '2022'
@@ -342,7 +417,7 @@ papers:
     venue_citation: Helsinki University of Technology, 2009
     year: '2009'
   Jxm1UeYAAAAJ:ZHo1McVdvXMC:
-    citations: 4
+    citations: 5
     title: Improving Actor-Critic Training with Steerable Action-Value Approximation Errors
     venue_citation: European Conference on Artificial Intelligence (ECAI), 2025
     year: '2025'
@@ -352,7 +427,7 @@ papers:
     venue_citation: 'NeurIPS Bayesian Deep Learning Workshop, arXiv: 1912.00796, 2019'
     year: '2019'
   Jxm1UeYAAAAJ:Zph67rFs4hoC:
-    citations: 2692
+    citations: 2886
     title: Evidential Deep Learning to Quantify Classification Uncertainty
     venue_citation: Advances in Neural Information Processing Systems (NeurIPS), 3179-3189, 2018
     year: '2018'
@@ -367,7 +442,7 @@ papers:
     venue_citation: Pattern Recognition 42 (6), 1104-1112, 2009
     year: '2009'
   Jxm1UeYAAAAJ:_xSYboBqXhAC:
-    citations: 8
+    citations: 9
     title: Bridging the Performance Gap Between Target-Free and Target-Based Reinforcement Learning
     venue_citation: ICLR, 2026
     year: '2026'
@@ -397,7 +472,7 @@ papers:
     venue_citation: US Patent App. 17/346,858, 2022
     year: '2022'
   Jxm1UeYAAAAJ:bFI3QPDXJZMC:
-    citations: 2
+    citations: 3
     title: Distributional Active Inference
     venue_citation: International Conference on Machine Learning (ICML), 2026
     year: '2026'
@@ -417,7 +492,7 @@ papers:
     venue_citation: arXiv preprint arXiv:2609.33407, 2026
     year: '2026'
   Jxm1UeYAAAAJ:e5wmG9Sq2KIC:
-    citations: 1
+    citations: 2
     title: Method and device for processing sensor data
     venue_citation: US Patent App. 17/086,057, 2021
     year: '2021'
@@ -427,7 +502,7 @@ papers:
     venue_citation: Bilkent University, 2008
     year: '2008'
   Jxm1UeYAAAAJ:fPk4N6BV_jEC:
-    citations: 7
+    citations: 8
     title: Overcoming Non-stationary Dynamics with Evidential Proximal Policy Optimization
     venue_citation: 'Transactions on Machine Learning Research, arXiv: 2503.01468, 2025'
     year: '2025'
@@ -447,7 +522,7 @@ papers:
     venue_citation: US Patent App. 17/646,197, 2022
     year: '2022'
   Jxm1UeYAAAAJ:hqOjcs7Dif8C:
-    citations: 151
+    citations: 152
     title: An augmented reality interface to contextual information
     venue_citation: Virtual reality 15 (2), 161-173, 2011
     year: '2011'
@@ -477,7 +552,7 @@ papers:
     venue_citation: International Conference on Uncertainty in Artificial Intelligence (UAI), 2026
     year: '2026'
   Jxm1UeYAAAAJ:ldfaerwXgEUC:
-    citations: 30
+    citations: 31
     title: 'EdVAE: Mitigating codebook collapse with evidential discrete variational autoencoders'
     venue_citation: Pattern Recognition 156, 110792, 2024
     year: '2024'
@@ -526,8 +601,13 @@ papers:
     title: Instance Label Prediction by Dirichlet Process Multiple Instance Learning.
     venue_citation: UAI, 380-389, 2014
     year: '2014'
+  Jxm1UeYAAAAJ:uWQEDVKXjbEC:
+    citations: 0
+    title: Reinforcement Learning Theory
+    venue_citation: ''
+    year: Unknown Year
   Jxm1UeYAAAAJ:u_35RYKgDlwC:
-    citations: 7
+    citations: 8
     title: Disentanglement with Factor Quantized Variational Autoencoders
     venue_citation: Neurocomputing, 2024
     year: '2024'
@@ -632,7 +712,7 @@ papers:
     venue_citation: "17th Workshop on Algorithmic Approaches for Transportation Modelling \u2026, 2017"
     year: '2017'
   RUfo3KoAAAAJ:9ZlFYXVOiuMC:
-    citations: 37
+    citations: 39
     title: Heuristic solutions to the long-term unit commitment problem with cogeneration plants
     venue_citation: Computers & operations research 39 (2), 269-282, 2012
     year: '2012'
@@ -647,7 +727,7 @@ papers:
     venue_citation: "Proceedings of the computational symposium on graph coloring and its \u2026, 2002"
     year: '2002'
   RUfo3KoAAAAJ:AvfA0Oy_GE0C:
-    citations: 69
+    citations: 70
     title: Outlier detection in urban traffic flow distributions
     venue_citation: 2018 IEEE international conference on data mining (ICDM), 935-940, 2018
     year: '2018'
@@ -682,7 +762,7 @@ papers:
     venue_citation: XXXVII Annual Conference of the Italian Operational Research Society, 104, 2006
     year: '2006'
   RUfo3KoAAAAJ:GtLg2Ama23sC:
-    citations: 0
+    citations: 1
     title: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
     venue_citation: Operations Research, Data Analytics and Logistics, 200513, 2026
     year: '2026'
@@ -702,7 +782,7 @@ papers:
     venue_citation: Journal of Scheduling, 2-3, 2008
     year: '2008'
   RUfo3KoAAAAJ:IjCSPb-OGe4C:
-    citations: 282
+    citations: 283
     title: Experimental methods for the analysis of optimization algorithms
     venue_citation: Springer, 2010
     year: '2010'
@@ -717,7 +797,7 @@ papers:
     venue_citation: Practice and Theory of Automated Timetabling, 2012
     year: '2012'
   RUfo3KoAAAAJ:KUbvn5osdkgC:
-    citations: 11
+    citations: 13
     title: An exact algorithm for group formation to promote collaborative learning
     venue_citation: 'LAK21: 11th International Learning Analytics and Knowledge Conference, 546-552, 2021'
     year: '2021'
@@ -797,7 +877,7 @@ papers:
     venue_citation: ''
     year: Unknown Year
   RUfo3KoAAAAJ:TIZ-Mc8IlK0C:
-    citations: 10
+    citations: 12
     title: Detecting wandering behavior of people with dementia
     venue_citation: 2021 international conference on data mining workshops (ICDMW), 727-733, 2021
     year: '2021'
@@ -807,17 +887,17 @@ papers:
     venue_citation: ''
     year: '2008'
   RUfo3KoAAAAJ:Tyk-4Ss8FVUC:
-    citations: 64
+    citations: 65
     title: "Synchronized permutation tests in replicated I\xD7 J designs"
     venue_citation: Journal of Statistical Planning and Inference 137 (8), 2564-2578, 2007
     year: '2007'
   RUfo3KoAAAAJ:ULOm3_A8WrAC:
-    citations: 71
+    citations: 72
     title: The balanced academic curriculum problem revisited
     venue_citation: Journal of Heuristics 18 (1), 119-148, 2012
     year: '2012'
   RUfo3KoAAAAJ:UeHWp8X0CEIC:
-    citations: 99
+    citations: 101
     title: Metaheuristics for the vehicle routing problem with stochastic demands
     venue_citation: International conference on parallel problem solving from nature, 450-460, 2004
     year: '2004'
@@ -832,7 +912,7 @@ papers:
     venue_citation: ''
     year: Unknown Year
   RUfo3KoAAAAJ:W7OEmFMy1HYC:
-    citations: 44
+    citations: 45
     title: Stochastic local search algorithms for the graph coloring problem
     venue_citation: Handbook of approximation algorithms and metaheuristics, 299-316, 2018
     year: '2018'
@@ -947,7 +1027,7 @@ papers:
     venue_citation: 'url: https://imada. sdu. dk/~ marco/DM871/Notes/dm545-main. pdf, 2015'
     year: '2015'
   RUfo3KoAAAAJ:d1gkVwhDpl0C:
-    citations: 333
+    citations: 338
     title: 'Pareto local optimum sets in the biobjective traveling salesman problem: An experimental study'
     venue_citation: Metaheuristics for multiobjective optimisation, 177-199, 2004
     year: '2004'
@@ -1027,7 +1107,7 @@ papers:
     venue_citation: XXXVI Annual Conference of the Italian Operational Research Society, 74, 2005
     year: '2005'
   RUfo3KoAAAAJ:kNdYIx-mwKoC:
-    citations: 10
+    citations: 11
     title: "A computational investigation of heuristic algorithms for 2\u2010edge\u2010connectivity augmentation"
     venue_citation: 'Networks: An International Journal 55 (4), 299-325, 2010'
     year: '2010'
@@ -1082,7 +1162,7 @@ papers:
     venue_citation: "Universit\xE4ts-und Landesbibliothek Darmstadt, 2005"
     year: '2005'
   RUfo3KoAAAAJ:qxL8FJ1GzNcC:
-    citations: 23
+    citations: 24
     title: Heuristic algorithms for Hadamard matrices with two circulant cores
     venue_citation: Theoretical computer science 407 (1-3), 274-277, 2008
     year: '2008'
@@ -1142,7 +1222,7 @@ papers:
     venue_citation: "Intellectics Group, Computer Science Department, Darmstadt University of \u2026, 2002"
     year: '2002'
   VoaosL4AAAAJ:0EnyYjriUFMC:
-    citations: 5
+    citations: 6
     title: 'Spatial warped Gaussian processes: Estimation and efficient field reconstruction'
     venue_citation: Entropy 23 (10), 1323, 2021
     year: '2021'
@@ -1152,12 +1232,12 @@ papers:
     venue_citation: Proceedings of the AAAI Conference on Artificial Intelligence 37 (8), 9260-9267, 2023
     year: '2023'
   VoaosL4AAAAJ:5nxA0vEk-isC:
-    citations: 9
+    citations: 11
     title: Stochastic multiplicative weights updates in zero-sum games
     venue_citation: arXiv preprint arXiv:2110.02134, 2021
     year: '2021'
   VoaosL4AAAAJ:8k81kl-MbHgC:
-    citations: 30
+    citations: 31
     title: Online algorithms with costly predictions
     venue_citation: International Conference on Artificial Intelligence and Statistics, 8078-8101, 2023
     year: '2023'
@@ -1167,7 +1247,7 @@ papers:
     venue_citation: arXiv preprint arXiv:2610.35827, 2026
     year: '2026'
   VoaosL4AAAAJ:9yKSN-GCB0IC:
-    citations: 90
+    citations: 95
     title: Anomaly detection and attribution in networks with temporally correlated traffic
     venue_citation: IEEE/ACM Transactions on Networking 26 (1), 131-144, 2017
     year: '2017'
@@ -1177,7 +1257,7 @@ papers:
     venue_citation: 2018 IEEE 87th Vehicular Technology Conference (VTC Spring), 1-5, 2018
     year: '2018'
   VoaosL4AAAAJ:KlAtU1dfN6UC:
-    citations: 1
+    citations: 2
     title: Analyzing  seeding for -means
     venue_citation: Forty-first International Conference on Machine Learning, 2024
     year: '2024'
@@ -1202,7 +1282,7 @@ papers:
     venue_citation: IEEE Internet of Things Journal 6 (2), 3031-3043, 2018
     year: '2018'
   VoaosL4AAAAJ:ULOm3_A8WrAC:
-    citations: 9
+    citations: 10
     title: The Complexity of Two-Team Polymatrix Games with Independent Adversaries
     venue_citation: International Conference on Learning Representations 2025, 2024
     year: '2024'
@@ -1227,7 +1307,7 @@ papers:
     venue_citation: Singapore University of Technology and Design, 0
     year: Unknown Year
   VoaosL4AAAAJ:YsMSGLbcyi4C:
-    citations: 30
+    citations: 31
     title: On the Analysis of EM for truncated mixtures of two Gaussians
     venue_citation: Algorithmic Learning Theory, 634-659, 2020
     year: '2020'
@@ -1242,12 +1322,12 @@ papers:
     venue_citation: New Frontiers in Game-Theoretic Learning-NExT-Game, 0
     year: Unknown Year
   VoaosL4AAAAJ:d1gkVwhDpl0C:
-    citations: 69
+    citations: 70
     title: 'Secure location of things (SLOT): Mitigating localization spoofing attacks in the Internet of Things'
     venue_citation: IEEE Internet of Things Journal 4 (6), 2199-2206, 2017
     year: '2017'
   VoaosL4AAAAJ:hqOjcs7Dif8C:
-    citations: 29
+    citations: 30
     title: 'From chaos to order: Symmetry and conservation laws in game dynamics'
     venue_citation: International Conference on Machine Learning, 7186-7196, 2020
     year: '2020'
@@ -1277,7 +1357,7 @@ papers:
     venue_citation: International Conference on Machine Learning, 1469-1478, 2020
     year: '2020'
   VoaosL4AAAAJ:zYLM7Y9cAGgC:
-    citations: 324
+    citations: 331
     title: Distributed anomaly detection using autoencoder neural networks in WSN for IoT
     venue_citation: 2018 ieee international conference on communications (icc), 1-6, 2018
     year: '2018'
@@ -1292,15 +1372,10 @@ papers:
     venue_citation: arXiv preprint arXiv:2506.01624, 2025
     year: '2025'
   _8yxhlMAAAAJ:HDshCWvjkbEC:
-    citations: 3
+    citations: 4
     title: Inverse concave-utility reinforcement learning is inverse game theory
     venue_citation: arXiv preprint arXiv:2405.19024, 2024
     year: '2024'
-  _8yxhlMAAAAJ:JV2RwH3_ST0C:
-    citations: 1
-    title: 'The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment'
-    venue_citation: arXiv preprint arXiv:2606.10747, 2026
-    year: '2026'
   _8yxhlMAAAAJ:KlAtU1dfN6UC:
     citations: 5
     title: "Modelling user\u2019s theory of ai\u2019s mind in interactive intelligent systems"
@@ -1314,12 +1389,17 @@ papers:
   _8yxhlMAAAAJ:M3NEmzRMIkIC:
     citations: 1
     title: Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies
-    venue_citation: arXiv preprint arXiv:2605.06470, 2026
+    venue_citation: Advances in Neural Information Processing Systems (NeurIPS 2026), 2026
+    year: '2026'
+  _8yxhlMAAAAJ:NMxIlDl6LWMC:
+    citations: 3
+    title: 'The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment'
+    venue_citation: "AI Transparency Journal 1 (1), 143\u2013153, 2026"
     year: '2026'
   _8yxhlMAAAAJ:RHpTSmoSYBkC:
-    citations: 7
+    citations: 8
     title: Value Improved Actor Critic Algorithms
-    venue_citation: "The Thirty-Ninth Annual Conference on Neural Information Processing Systems \u2026, 2025"
+    venue_citation: Advances in Neural Information Processing Systems (NeurIPS 2025), 2025
     year: '2025'
   _8yxhlMAAAAJ:UeHWp8X0CEIC:
     citations: 0
@@ -1327,7 +1407,7 @@ papers:
     venue_citation: ''
     year: '2018'
   _8yxhlMAAAAJ:W7OEmFMy1HYC:
-    citations: 5
+    citations: 6
     title: Distributed Influence-Augmented Local Simulators for Parallel MARL in Large Networked Systems
     venue_citation: 36th Conference on Neural Information Processing Systems (NeurIPS 2022), 2022
     year: '2022'
@@ -1337,12 +1417,12 @@ papers:
     venue_citation: Frontiers in Artificial Intelligence 6, 61, 2023
     year: '2023'
   _8yxhlMAAAAJ:Y0pCki6q_DkC:
-    citations: 14
+    citations: 15
     title: Best-Response Bayesian Reinforcement Learning with Bayes-adaptive POMDPs for Centaurs
     venue_citation: "AAMAS '22: Proceedings of the 21st International Conference on Autonomous \u2026, 2022"
     year: '2022'
   _8yxhlMAAAAJ:YsMSGLbcyi4C:
-    citations: 7
+    citations: 8
     title: Differentiable User Models
     venue_citation: The 39th Conference on Uncertainty in Artificial Intelligence (UAI 2023), 2023
     year: '2023'
@@ -1352,12 +1432,12 @@ papers:
     venue_citation: "The 14th Workshop on Optimization and Learning in Multiagent Systems \u2026, 2023"
     year: '2023'
   _8yxhlMAAAAJ:_Qo2XoVZTnwC:
-    citations: 5
+    citations: 6
     title: 'SHARPIE: a modular framework for reinforcement learning and human-ai interaction experiments'
     venue_citation: arXiv preprint arXiv:2501.19245, 2025
     year: '2025'
   _8yxhlMAAAAJ:blknAaTinKkC:
-    citations: 2
+    citations: 3
     title: Distributional Active Inference
     venue_citation: 'ICML 2026: Forty-third International Conference on Machine Learning, 2026'
     year: '2026'
@@ -1367,7 +1447,7 @@ papers:
     venue_citation: "Bridging Game Theory and Deep Learning Workshop NeurIPS 2019 (Smooth Games \u2026, 2019"
     year: '2019'
   _8yxhlMAAAAJ:eQOLeE2rZwMC:
-    citations: 3
+    citations: 4
     title: Uncoupled Learning of Differential Stackelberg Equilibria with Commitments
     venue_citation: "AAMAS '24: Proceedings of the 23rd International Conference on Autonomous \u2026, 2024"
     year: '2024'
@@ -1387,7 +1467,7 @@ papers:
     venue_citation: ICLR 2026 Workshop Proposals, 0
     year: Unknown Year
   _8yxhlMAAAAJ:j3f4tGmQtD8C:
-    citations: 3
+    citations: 4
     title: On the Complexity of Learning to Cooperate with Populations of Socially Rational Agents
     venue_citation: arXiv preprint arXiv:2407.00419, 2024
     year: '2024'
